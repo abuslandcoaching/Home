@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="no" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abusland Coaching – Klarhet, trygghet og personlig vekst</title>
+    <meta name="description" content="Moderne coaching og veiledning for deg som ønsker mer klarhet, balanse og retning i livet og arbeidshverdagen.">
+    
+    <!-- Google Fonts: Cormorant Garamond (elegant serif) & Plus Jakarta Sans (ren sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF8F5',
+                        sand: '#F3EFEA',
+                        'sand-dark': '#E6DFD5',
+                        sage: '#8C6B54',
+                        'sage-dark': '#735642',
+                        'sage-light': '#F3EFEA',
+                        charcoal: '#232320',
+                        'charcoal-muted': '#57544F',
+                        terracotta: '#8C6B54',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Subtile animasjoner og finjusteringer -->
+    <style>
+        body {
+            background-color: #FAF8F5;
+            color: #232320;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Scroll-reveal animasjoner */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Staggered delay hjelpere */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+
+        /* Dekorativ organisk glød i hero */
+        .hero-orb {
+            background: radial-gradient(circle at 30% 30%, rgba(140, 107, 84, 0.14), rgba(243, 239, 234, 0.45) 55%, transparent 75%);
+            filter: blur(45px);
+        }
+        .hero-orb-2 {
+            background: radial-gradient(circle at 70% 70%, rgba(140, 107, 84, 0.09), rgba(243, 239, 234, 0.35) 60%, transparent 80%);
+            filter: blur(55px);
+        }
+    </style>
+</head>
+<body class="font-sans text-charcoal selection:bg-terracotta/20 selection:text-charcoal overflow-x-hidden">
+
+    <!-- 1. Minimalistisk sticky navigasjonsbar -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-cream/85 backdrop-blur-md border-b border-transparent">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo / Merkenavn -->
+            <a href="#top" class="font-serif text-2xl tracking-tight font-medium text-charcoal hover:text-terracotta transition-colors">
+                Abusland Coaching
+            </a>
+
+            <!-- Desktop navigasjonslenker -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-charcoal-muted">
+                <a href="#filosofi" class="hover:text-charcoal transition-colors">Filosofi</a>
+                <a href="https://abuslandcoaching.github.io/booking/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-charcoal text-cream text-sm font-medium hover:bg-terracotta transition-all duration-300">
+                    Book samtale
+                </a>
+            </nav>
+
+            <!-- Mobilmeny-knapp -->
+            <button id="mobile-menu-btn" aria-label="Åpne meny" class="md:hidden p-2 rounded-full text-charcoal hover:bg-sand transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 8h16M4 16h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobilmeny panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-sand-dark px-6 py-6 space-y-4">
+            <a href="#filosofi" class="mobile-link block text-base font-medium text-charcoal-muted hover:text-charcoal">Filosofi</a>
+            <a href="https://abuslandcoaching.github.io/booking/" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-5 py-3 rounded-full bg-charcoal text-cream text-sm font-medium hover:bg-terracotta transition-colors">
+                Book samtale
+            </a>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- 2. Seksjon 1: Hero-seksjon -->
+        <section class="relative min-h-[90vh] pt-32 pb-20 flex items-center overflow-hidden">
+            <!-- Stemningsfulle bakgrunnsgradienter -->
+            <div class="hero-orb absolute -top-20 -left-20 w-[520px] h-[520px] rounded-full pointer-events-none"></div>
+            <div class="hero-orb-2 absolute bottom-0 -right-24 w-[600px] h-[600px] rounded-full pointer-events-none"></div>
+
+            <div class="relative max-w-6xl mx-auto px-6 w-full grid lg:grid-cols-12 gap-12 lg:gap-12 items-center">
+                <!-- Tekstkolonne -->
+                <div class="lg:col-span-7 reveal active">
+                    <div class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-terracotta mb-6">
+                        <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+                        Mental trening &amp; coaching
+                    </div>
+
+                    <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.06] tracking-tight text-charcoal mb-6">
+                        Finn ro, <span class="italic text-terracotta">retning og balanse</span> i hverdagen.
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-charcoal-muted leading-relaxed max-w-xl mb-10 font-light">
+                        Et rolig og trygt rom for deg som ønsker å sortere tanker, styrke mental kraft og ta bevisste valg videre.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-5">
+                        <a href="https://abuslandcoaching.github.io/booking/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-charcoal text-cream text-sm font-medium hover:bg-terracotta transition-all duration-300 shadow-sm">
+                            Book en samtale
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                        <a href="#filosofi" class="inline-flex items-center justify-center px-4 py-3 text-sm font-medium text-charcoal-muted hover:text-charcoal underline underline-offset-4 decoration-sand-dark hover:decoration-terracotta transition-colors">
+                            Les om filosofien
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Stemningsfull visuell bue-komposisjon -->
+                <div class="lg:col-span-5 reveal delay-200 active">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="aspect-[4/5] rounded-t-[180px] rounded-b-[28px] overflow-hidden bg-sand shadow-lg border border-white/60 relative">
+                            <img 
+                                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" 
+                                alt="Rolig og harmonisk nordisk atmosfære" 
+                                onerror="this.src='https://placehold.co/800x1000/F3EFEA/8C6B54?text=Abusland+Coaching'"
+                                class="w-full h-full object-cover object-center"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/20 via-transparent to-transparent"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Seksjon 2: Filosofi / Om coaching -->
+        <section id="filosofi" class="py-24 sm:py-36 bg-sand/60 border-t border-sand-dark/60">
+            <div class="max-w-3xl mx-auto px-6 text-center reveal">
+                <span class="text-xs uppercase tracking-[0.22em] font-medium text-terracotta block mb-5">Filosofi</span>
+                
+                <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.15] text-charcoal mb-8">
+                    En trygg samtale der du får rom til å lande
+                </h2>
+                
+                <p class="text-base sm:text-lg text-charcoal-muted leading-relaxed font-light mb-5">
+                    I en hverdag med høyt tempo og mange forventninger er det lett å miste kontakten med det som faktisk betyr noe. Hos Abusland Coaching møter du ingen pekefinger eller ferdige fasiter – bare et fortrolig rom for ærlig refleksjon.
+                </p>
+                
+                <p class="text-base sm:text-lg text-charcoal-muted leading-relaxed font-light mb-14">
+                    Sammen skaper vi oversikt, ro og konkrete steg som passer inn i ditt liv og ditt tempo.
+                </p>
+
+                <!-- 3 enkle nøkkelord uten tunge bokser -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-12 pt-8 border-t border-sand-dark mb-14">
+                    <span class="font-serif text-2xl sm:text-3xl text-charcoal">Tilstedeværelse</span>
+                    <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-terracotta/50"></span>
+                    <span class="font-serif text-2xl sm:text-3xl text-charcoal">Klarhet</span>
+                    <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-terracotta/50"></span>
+                    <span class="font-serif text-2xl sm:text-3xl text-charcoal">Retning</span>
+                </div>
+
+                <a href="https://abuslandcoaching.github.io/booking/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full border border-charcoal/25 text-charcoal text-sm font-medium hover:bg-charcoal hover:text-cream hover:border-charcoal transition-all duration-300">
+                    Bestill tid
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Ultra-minimalistisk footer -->
+    <footer class="border-t border-sand-dark/70 bg-cream py-10">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-charcoal-muted">
+            <p class="font-serif text-xl text-charcoal">Abusland Coaching</p>
+            <p class="text-xs">© <span id="year">2026</span> Abusland Coaching</p>
+            <a href="https://abuslandcoaching.github.io/booking/" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-terracotta hover:text-charcoal transition-colors">
+                Booking →
+            </a>
+        </div>
+    </footer>
+
+    <!-- Interaktivitet: Mobilmeny, Navbar-skygge og Scroll-reveal -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Oppdater årstall i footer
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Sticky navbar bakgrunn/skygge ved scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 24) {
+                    navbar.classList.add('border-sand-dark/70', 'shadow-sm', 'bg-cream/95');
+                    navbar.classList.remove('border-transparent', 'bg-cream/85');
+                } else {
+                    navbar.classList.remove('border-sand-dark/70', 'shadow-sm', 'bg-cream/95');
+                    navbar.classList.add('border-transparent', 'bg-cream/85');
+                }
+            });
+
+            // Mobilmeny
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Scroll Reveal Observer
+            const revealElements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
